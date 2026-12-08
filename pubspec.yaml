@@ -1,7 +1,7 @@
-name: stray_dart
+name: stray
 description: A sample command-line application with basic argument parsing.
 version: 0.0.1
-# repository: https://github.com/my_org/my_repo
+repository: https://github.com/alexanderniki/stray-dart
 
 environment:
   sdk: ^3.14.0

@@ -5,6 +5,7 @@
 # MacOS specific files
 .DS_Store
 
-# Compiled executables
+# Compiled executables & build artifacts
+build/
 stray
 *.exe
